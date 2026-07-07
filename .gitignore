@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtualenvs
+.venv/
+venv/
+env/
+.env
+
+# Editor / OS / agent scratch
+.DS_Store
+.agents
+.idea/
+.vscode/
+
+# Model weights & checkpoints — downloaded or trained at runtime, never committed
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+checkpoints/
+checkpoint/
+outputs/
+output/
+test_sdxl_sd3/
+
+# Runtime training dirs (populated inside the container during training)
+img/
+datasets/
+test_data/
+*_tourn.zip
+cache/
+.cache/
+
+# Logs / archives / samples / temp (individual-training & eval artifacts)
+*.log
+*.zip
+*.tar
+*.tar.gz
+samples/
+sample/
+wandb/
+tmp/
+*.tmp
